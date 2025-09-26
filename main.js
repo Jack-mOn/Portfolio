@@ -17,8 +17,8 @@ const translations = {
     'about-achievements': '个人成就',
     'about-achievements-list': [
       '广州软件优秀毕业生',
-      '英语四六级证书',
-      '计算机设计大赛省2等奖证书'
+      '四六级证书',
+      '计算机设计大赛省2等奖'
     ],
     'projects-title': '我的项目',
     'projects-subtitle': '项目1的详细描述。在这里介绍项目的主要功能、使用的技术栈和解决的问题。',
@@ -64,11 +64,11 @@ const translations = {
     'about-experience': 'Professional Experience',
     'about-achievements': 'Personal Achievements',
     'about-achievements-list': [
-      'Outstanding Graduate of Tsinghua University',
-      'Microsoft MVP',
-      'Huawei Developer Certification'
+      'Guangzhou Software Outstanding Graduate',
+      'CET-4 and CET-6 Certificates',
+      'Provincial 2nd Prize in Computer Design Competition'
     ],
-    'about-achievements-list-0': 'Outstanding Graduate of Guangzhou Software Institute',
+    'about-achievements-list-0': 'Guangzhou Software Outstanding Graduate',
     'about-achievements-list-1': 'CET-4 and CET-6 Certificates',
     'about-achievements-list-2': 'Provincial 2nd Prize in Computer Design Competition',
     'projects-title': 'My Projects',
@@ -98,8 +98,8 @@ const translations = {
     'edu-stanford-master': 'Guangzhou Software Institute - Bachelor',
     'exp-google': 'Google - AI Engineer',
     'exp-openai': 'OpenAI - Software Engineer',
-    'about-achievements-list-0': 'Outstanding Graduate of Tsinghua University',
-    'about-achievements-list-1': 'English Proficiency Certificate',
+    'about-achievements-list-0': 'Guangzhou Software Outstanding Graduate',
+    'about-achievements-list-1': 'CET-4 and CET-6 Certificates',
     'about-achievements-list-2': 'Provincial 2nd Prize in Computer Design Competition'
   }
 };
